@@ -4255,13 +4255,13 @@
   "market_rate_comparison": 240391.66666666666
  },
  "release": {
-  "built_at": "2026-12-13T05:36Z",
-  "code_commit": "8e82a97",
+  "built_at": "2026-12-14T05:00Z",
+  "code_commit": "852ad60",
   "inputs": {
    "sales_w2pb-icbu.json": {
-    "fetched": "2026-12-13",
+    "fetched": "2026-12-14",
     "rows": 13491,
-    "sha256": "6322ccf27484ceb2"
+    "sha256": "d8bc65f082fa5e59"
    },
    "sales_usep-8jbt.json": {
     "fetched": "2026-11-25",
@@ -5028,9 +5028,9 @@
      "kf_var": 0.0006181525358002343,
      "n": 40,
      "mode": "provisional",
-     "published_at": "2026-12-13",
+     "published_at": "2026-12-14",
      "data_through": "2026-10-30",
-     "code_commit": "8e82a97",
+     "code_commit": "852ad60",
      "move": 1.039432160299231,
      "move_lo": 0.9138155076161071,
      "move_hi": 1.1823165692195814,
@@ -7248,9 +7248,9 @@
      "kf_var": 0.0015639070949973665,
      "n": 40,
      "mode": "provisional",
-     "published_at": "2026-12-13",
+     "published_at": "2026-12-14",
      "data_through": "2026-10-30",
-     "code_commit": "8e82a97",
+     "code_commit": "852ad60",
      "move": 0.9772133841558475,
      "move_lo": 0.8345401326322496,
      "move_hi": 1.1442781009959324,
