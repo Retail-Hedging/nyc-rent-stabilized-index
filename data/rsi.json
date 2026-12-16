@@ -4255,13 +4255,13 @@
   "market_rate_comparison": 240391.66666666666
  },
  "release": {
-  "built_at": "2026-12-16T06:58Z",
-  "code_commit": "46c8345",
+  "built_at": "2026-12-16T22:11Z",
+  "code_commit": "66f16e4",
   "inputs": {
    "sales_w2pb-icbu.json": {
-    "fetched": "2026-12-14",
+    "fetched": "2026-12-16",
     "rows": 13491,
-    "sha256": "d8bc65f082fa5e59"
+    "sha256": "ef42ee653b2079c8"
    },
    "sales_usep-8jbt.json": {
     "fetched": "2026-12-16",
@@ -5030,7 +5030,7 @@
      "mode": "provisional",
      "published_at": "2026-12-16",
      "data_through": "2026-11-30",
-     "code_commit": "46c8345",
+     "code_commit": "66f16e4",
      "move": 1.0696956573425174,
      "move_lo": 0.9728604095426093,
      "move_hi": 1.1761695594904609,
@@ -7267,7 +7267,7 @@
      "mode": "provisional",
      "published_at": "2026-12-16",
      "data_through": "2026-11-30",
-     "code_commit": "46c8345",
+     "code_commit": "66f16e4",
      "move": 0.887257011965291,
      "move_lo": 0.7678141793067597,
      "move_hi": 1.02528062973823,
