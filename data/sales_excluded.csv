@@ -3409,6 +3409,7 @@ bbl,date,address,cls,units,price,reason
 1005800011,2026-08-27,"70 CHARLTON STREET, 4F",D9,122.0,2425000.0,stabilized: 421-a / co-op / Class B / 610
 1009160048,2026-08-27,224 EAST 36TH STREET,C5,19.0,2997500.0,stabilized: 421-a / co-op / Class B / 610
 1011860015,2026-08-31,315 WEST 77TH STREET,C5,10.0,4500000.0,stabilized: 421-a / co-op / Class B / 610
+2025810011,2026-08-31,520 WALES AVENUE,C4,8.0,3800000.0,"outlier (3x IQR, borough-year)"
 3023860007,2026-09-03,130 HOPE STREET,D7,143.0,122500000.0,stabilized: 421-a / co-op / Class B / 610
 3008020050,2026-09-09,771 52 STREET,C2,6.0,1230000.0,stabilized: 421-a / co-op / Class B / 610
 3064970060,2026-09-10,771 EAST 9TH STREET,C2,6.0,1200000.0,stabilized: 421-a / co-op / Class B / 610
@@ -3430,11 +3431,42 @@ bbl,date,address,cls,units,price,reason
 2041940025,2026-10-07,2900 ST THERESA AVENUE,D1,54.0,7250000.0,portfolio sale (one price recorded on several lots)
 2041940032,2026-10-07,2916 ST THERESA AVENUE,D1,49.0,7250000.0,portfolio sale (one price recorded on several lots)
 3004030029,2026-10-07,370 BALTIC STREET,C1,8.0,5175000.0,portfolio sale (one price recorded on several lots)
+3028270131,2026-10-08,518 MEEKER AVENUE,D1,10.0,2925000.0,stabilized: 421-a / co-op / Class B / 610
 1013960057,2026-10-13,800 LEXINGTON AVENUE,S9,6.0,11500000.0,portfolio sale (one price recorded on several lots)
 3065760026,2026-10-13,1448 WEST 8 STREET,C1,16.0,1870000.0,stabilized: 421-a / co-op / Class B / 610
+3011360062,2026-10-16,541 BERGEN STREET,C1,18.0,4519342.0,portfolio sale (one price recorded on several lots)
+3011430038,2026-10-16,534 BERGEN STREET,C2,6.0,4519342.0,portfolio sale (one price recorded on several lots)
+1003720006,2026-10-20,24 AVENUE C,C4,6.0,2900000.0,stabilized: 421-a / co-op / Class B / 610
 4035750003,2026-10-21,10-15 SENECA AVENUE,C2,6.0,1150000.0,stabilized: 421-a / co-op / Class B / 610
+3067460037,2026-10-26,1392 EAST 18 STREET,C2,6.0,2350000.0,stabilized: 421-a / co-op / Class B / 610
 1005800011,2026-10-27,"70 CHARLTON STREET, 5C",D9,122.0,2375000.0,stabilized: 421-a / co-op / Class B / 610
+3050830050,2026-10-27,100 LENOX RD,D6,95.0,52000000.0,stabilized: 421-a / co-op / Class B / 610
+1015460045,2026-10-29,314 EAST 84 STREET,C1,15.0,11650000.0,portfolio sale (one price recorded on several lots)
+1015460046,2026-10-29,312 EAST 84 STREET,C1,15.0,11650000.0,portfolio sale (one price recorded on several lots)
 2025240056,2026-10-29,989 OGDEN AVENUE,C1,14.0,3000000.0,portfolio sale (one price recorded on several lots)
 2025240057,2026-10-29,987 OGDEN AVENUE,C1,14.0,3000000.0,portfolio sale (one price recorded on several lots)
+4001940006,2026-10-29,39-29 47 AVENUE,S9,6.0,3100000.0,stabilized: 421-a / co-op / Class B / 610
 1015430049,2026-10-30,1560 2 AVENUE,C7,10.0,8000000.0,portfolio sale (one price recorded on several lots)
 1015430149,2026-10-30,304 EAST 81 STREET,C7,11.0,8000000.0,portfolio sale (one price recorded on several lots)
+1004990007,2026-11-02,110 GREENE STREET,O6,16.0,226000000.0,not a rental building class (O6)
+1010330001,2026-11-05,360 WEST 43 STREET,D6,256.0,142500000.0,stabilized: 421-a / co-op / Class B / 610
+4008690037,2026-11-05,21-14 CRESCENT STREET,C1,32.0,41000000.0,portfolio sale (one price recorded on several lots)
+4008690040,2026-11-05,21-24 CRESCENT STREET,C1,32.0,41000000.0,portfolio sale (one price recorded on several lots)
+4008690043,2026-11-05,21-32 CRESCENT STREET,C1,32.0,41000000.0,portfolio sale (one price recorded on several lots)
+4008690047,2026-11-05,21-36 CRESCENT STREET,C1,32.0,41000000.0,portfolio sale (one price recorded on several lots)
+4008690049,2026-11-05,21-44 CRESCENT STREET,C1,32.0,41000000.0,portfolio sale (one price recorded on several lots)
+4008690053,2026-11-05,21-52 CRESCENT STREET,C1,32.0,41000000.0,portfolio sale (one price recorded on several lots)
+4008690056,2026-11-05,21-58 CRESCENT STREET,C1,32.0,41000000.0,portfolio sale (one price recorded on several lots)
+4008690059,2026-11-05,21-66 CRESCENT STREET,C1,32.0,41000000.0,portfolio sale (one price recorded on several lots)
+1003100022,2026-11-13,47 ESSEX STREET,C7,8.0,3250000.0,stabilized: 421-a / co-op / Class B / 610
+3043040074,2026-11-18,711 MILLER AVENUE,C2,6.0,407300.0,stabilized: 421-a / co-op / Class B / 610
+3050660068,2026-11-18,271 LENOX ROAD,D6,55.0,25000000.0,stabilized: 421-a / co-op / Class B / 610
+1014220048,2026-11-19,"1165 THIRD AVE, 4G",D6,200.0,436500.0,single-apartment transfer
+3053860079,2026-11-19,"561 EAST 2 STREET, 16",C1,16.0,1450000.0,portfolio sale (one price recorded on several lots)
+3057110067,2026-11-19,1221 60 STREET,C1,16.0,1450000.0,portfolio sale (one price recorded on several lots)
+3018230091,2026-11-20,303 PUTNAM AVENUE,C1,16.0,2000000.0,portfolio sale (one price recorded on several lots)
+3018230093,2026-11-20,299 PUTNAM AVENUE,C1,16.0,2000000.0,portfolio sale (one price recorded on several lots)
+2046570085,2026-11-23,723 EAST 212TH STREET,C1,8.0,966667.0,portfolio sale (one price recorded on several lots)
+2046570086,2026-11-23,721 EAST 212TH STREET,C1,8.0,966667.0,portfolio sale (one price recorded on several lots)
+2046570087,2026-11-23,719 EAST 212TH STREET,C1,8.0,966667.0,portfolio sale (one price recorded on several lots)
+4006260056,2026-11-24,30-26 35TH STREET,C1,22.0,3650000.0,stabilized: 421-a / co-op / Class B / 610
